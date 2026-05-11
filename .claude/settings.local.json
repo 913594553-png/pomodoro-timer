@@ -1,0 +1,32 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(cargo *)",
+      "PowerShell(rustup default *)",
+      "PowerShell(rustup install *)",
+      "PowerShell(npm run *)",
+      "PowerShell(npx tauri dev)",
+      "PowerShell(rustup target *)",
+      "PowerShell(rustup show *)",
+      "PowerShell(rustup toolchain *)",
+      "PowerShell(winget install *)",
+      "PowerShell($env:PATH = [System.Environment]::GetEnvironmentVariable\\(\"PATH\", \"Machine\"\\) + \";\" + [System.Environment]::GetEnvironmentVariable\\(\"PATH\", \"User\"\\); npx tauri dev)",
+      "PowerShell(Get-ChildItem -Path \"C:\\\\Program Files \\(x86\\)\\\\Microsoft Visual Studio\\\\2022\\\\BuildTools\\\\VC\" -Recurse -ErrorAction SilentlyContinue | Where-Object { $_.Name -eq \"link.exe\" } | Select-Object -First 5)",
+      "PowerShell(& \"C:\\\\Program Files \\(x86\\)\\\\Microsoft Visual Studio\\\\Installer\\\\vs_installer.exe\" modify --installPath \"C:\\\\Program Files \\(x86\\)\\\\Microsoft Visual Studio\\\\2022\\\\BuildTools\" --add Microsoft.VisualStudio.Component.VC.Tools.x86.x64 --quiet --wait)",
+      "PowerShell(winget uninstall *)",
+      "PowerShell(Get-ChildItem -Path \"C:\\\\Program Files \\(x86\\)\\\\Microsoft Visual Studio\\\\2022\\\\BuildTools\\\\VC\\\\Tools\" -Recurse -Filter \"link.exe\" -ErrorAction SilentlyContinue | Select-Object -First 1 | ForEach-Object { $_.FullName })",
+      "PowerShell($env:PATH = \"C:\\\\Program Files \\(x86\\)\\\\Microsoft Visual Studio\\\\2022\\\\BuildTools\\\\VC\\\\Tools\\\\MSVC\\\\14.44.35207\\\\bin\\\\Hostx64\\\\x64;\" + $env:PATH; npx tauri dev)",
+      "PowerShell(jq *)",
+      "PowerShell(git *)",
+      "PowerShell(git config *)",
+      "PowerShell(ssh-keygen *)",
+      "PowerShell(New-Item *)",
+      "PowerShell(Get-Service *)",
+      "PowerShell(Get-Content *)",
+      "PowerShell($env:Path = [System.Environment]::GetEnvironmentVariable\\(\"Path\", \"Machine\"\\) + \";\" + [System.Environment]::GetEnvironmentVariable\\(\"Path\", \"User\"\\); ssh -T git@github.com 2>&1)",
+      "PowerShell($env:Path = [System.Environment]::GetEnvironmentVariable\\(\"Path\", \"Machine\"\\) + \";\" + [System.Environment]::GetEnvironmentVariable\\(\"Path\", \"User\"\\); Start-Process powershell -Verb RunAs -ArgumentList \"-Command\", \"Start-Service ssh-agent; Set-Service ssh-agent -StartupType Automatic\")",
+      "PowerShell(ssh-add *)",
+      "PowerShell($env:Path = [System.Environment]::GetEnvironmentVariable\\(\"Path\", \"Machine\"\\) + \";\" + [System.Environment]::GetEnvironmentVariable\\(\"Path\", \"User\"\\); ssh -o ConnectTimeout=10 -o StrictHostKeyChecking=accept-new -T git@github.com 2>&1)"
+    ]
+  }
+}
